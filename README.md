@@ -120,6 +120,8 @@ which the provider has [no argument for](https://registry.terraform.io/providers
   such as `use1-az3` and `euw1-az4`, cannot have either.
 - AWS refuses a gateway whose name begins [`rgw-`](https://docs.aws.amazon.com/vpc-lattice/latest/APIReference/API_CreateResourceGateway.html)
   and a configuration whose name begins [`rcfg-`](https://docs.aws.amazon.com/vpc-lattice/latest/APIReference/API_CreateResourceConfiguration.html).
+- A gateway's name can be used once in an account and Region. A second gateway with the same name is refused
+  with `ConflictException: RESOURCE_GATEWAY with name ... already exists`, whichever VPC it is in.
 - Only the security groups and the tags of a gateway change in place. A change of its subnets, its
   `ipv4_addresses_per_eni` or any other setting makes a new gateway, with new configurations on it.
 - An `ip_address`, `cidr_ranges` and `port_ranges` change in place. A change of `domain_name`, `arn` or

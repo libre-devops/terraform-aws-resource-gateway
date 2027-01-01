@@ -51,8 +51,8 @@ locals {
 
   # AWS refuses a name that begins sg-, rgw- or rcfg-, so these begin secgrp-, resgw- and rescfg-.
   group_name         = "secgrp-${var.short}-${var.loc}-${terraform.workspace}-001"
-  gateway_name       = "resgw-${var.short}-${var.loc}-${terraform.workspace}-001"
-  configuration_name = "rescfg-${var.short}-${var.loc}-${terraform.workspace}-001"
+  gateway_name       = "resgw-${var.short}-${var.loc}-${terraform.workspace}-min-001"
+  configuration_name = "rescfg-${var.short}-${var.loc}-${terraform.workspace}-min-001"
 }
 
 module "vpc" {
