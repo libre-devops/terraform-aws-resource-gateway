@@ -36,6 +36,4 @@ NAT gateway to reach.
 In a real stack the consumer is often another account. Its half is the same `vpc_endpoint` call, once the
 configuration is shared through AWS RAM.
 
-The plan warns that the VPCs have no flow logs, which a test VPC can do without.
-
 [![Terraform Registry](https://img.shields.io/badge/registry-libre--devops-7B42BC?logo=terraform&logoColor=white)](https://registry.terraform.io/namespaces/libre-devops)

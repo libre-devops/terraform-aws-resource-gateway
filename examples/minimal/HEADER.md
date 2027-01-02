@@ -24,6 +24,4 @@ there to put the gateway in and to say what it reaches. The environment comes fr
 (`terraform.workspace`), not a variable. Run it with `just e2e minimal`, which applies the stack then always
 destroys it.
 
-The plan warns that the VPC has no flow log, which a test VPC can do without.
-
 [![Terraform Registry](https://img.shields.io/badge/registry-libre--devops-7B42BC?logo=terraform&logoColor=white)](https://registry.terraform.io/namespaces/libre-devops)
