@@ -48,7 +48,7 @@ module "tags" {
 # no peering, no transit gateway and no route.
 module "vpc" {
   source  = "libre-devops/vpc/aws"
-  version = "~> 6.0, >= 6.0.1"
+  version = "~> 6.2"
 
   region = local.region
   tags   = module.tags.tags

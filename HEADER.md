@@ -166,7 +166,7 @@ module "resource_gateway" {
   resource_gateways = {
     "resgw-ldo-euw2-prd-001" = {
       vpc_id             = module.vpc.ids[local.vpc_name]
-      subnet_ids         = module.vpc.subnet_ids_by_route_table["${local.vpc_name}/private"]
+      subnet_ids         = module.vpc.subnet_ids_by_vpc[local.vpc_name]
       security_group_ids = [module.security_group.ids[local.group_name]]
     }
   }

@@ -92,7 +92,7 @@ module "tags" {
 # no peering, no transit gateway and no route.
 module "vpc" {
   source  = "libre-devops/vpc/aws"
-  version = "~> 6.0, >= 6.0.1"
+  version = "~> 6.2"
 
   region = local.region
   tags   = module.tags.tags
@@ -235,7 +235,7 @@ data "aws_vpc_endpoint_associations" "azure" {
 | <a name="module_resource_gateway"></a> [resource\_gateway](#module\_resource\_gateway) | ../../ | n/a |
 | <a name="module_security_group"></a> [security\_group](#module\_security\_group) | libre-devops/security-group/aws | ~> 6.0 |
 | <a name="module_tags"></a> [tags](#module\_tags) | libre-devops/tags/aws | ~> 6.0 |
-| <a name="module_vpc"></a> [vpc](#module\_vpc) | libre-devops/vpc/aws | ~> 6.0, >= 6.0.1 |
+| <a name="module_vpc"></a> [vpc](#module\_vpc) | libre-devops/vpc/aws | ~> 6.2 |
 | <a name="module_vpc_endpoint"></a> [vpc\_endpoint](#module\_vpc\_endpoint) | libre-devops/vpc-endpoint/aws | ~> 6.0 |
 
 ## Resources

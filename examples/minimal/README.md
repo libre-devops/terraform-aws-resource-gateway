@@ -55,7 +55,7 @@ locals {
 
 module "vpc" {
   source  = "libre-devops/vpc/aws"
-  version = "~> 6.0, >= 6.0.1"
+  version = "~> 6.2"
 
   vpcs = {
     (local.vpc_name) = {
@@ -128,7 +128,7 @@ module "resource_gateway" {
 | ---- | ------ | ------- |
 | <a name="module_resource_gateway"></a> [resource\_gateway](#module\_resource\_gateway) | ../../ | n/a |
 | <a name="module_security_group"></a> [security\_group](#module\_security\_group) | libre-devops/security-group/aws | ~> 6.0 |
-| <a name="module_vpc"></a> [vpc](#module\_vpc) | libre-devops/vpc/aws | ~> 6.0, >= 6.0.1 |
+| <a name="module_vpc"></a> [vpc](#module\_vpc) | libre-devops/vpc/aws | ~> 6.2 |
 
 ## Resources
 
